@@ -1,0 +1,26 @@
+.Plava_pozadina {
+	background-color: blue;
+}
+.NavStyle {
+	background-color: hwb(34 77% 9%);
+	text-align: center;
+}
+.Image_resize {
+	width: 350px;
+}
+.ime_naslov {
+	text-decoration: underline;
+}
+.web_boja {
+	color: goldenrod;
+}
+.icons {
+	width: 30px;
+}
+.divone {
+	text-align: center;
+}
+.footerdiv {
+	background-color: blanchedalmond;
+	text-align: center;
+}
